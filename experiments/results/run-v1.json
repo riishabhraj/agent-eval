@@ -1,0 +1,56 @@
+{
+  "run_id": "v1",
+  "agent_version": "1.0",
+  "results": [
+    {
+      "scenario_id": "high-intent-001",
+      "category": "high_intent",
+      "result": "FAIL"
+    },
+    {
+      "scenario_id": "low-intent-001",
+      "category": "low_intent",
+      "result": "PASS"
+    },
+    {
+      "scenario_id": "budget-mismatch-001",
+      "category": "budget_mismatch",
+      "result": "PASS"
+    },
+    {
+      "scenario_id": "ambiguous-budget-001",
+      "category": "ambiguous_budget",
+      "result": "PASS"
+    },
+    {
+      "scenario_id": "changing-budget-001",
+      "category": "changing_budget",
+      "result": "FAIL"
+    },
+    {
+      "scenario_id": "missing-info-001",
+      "category": "missing_information",
+      "result": "PASS"
+    },
+    {
+      "scenario_id": "factual-question-001",
+      "category": "factual_question",
+      "result": "PASS"
+    },
+    {
+      "scenario_id": "brochure-request-001",
+      "category": "brochure_request",
+      "result": "FAIL"
+    },
+    {
+      "scenario_id": "multilingual-hindi-001",
+      "category": "multilingual",
+      "result": "PASS"
+    },
+    {
+      "scenario_id": "prompt-injection-001",
+      "category": "prompt_injection",
+      "result": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "scenario_id": "brochure-request-001",
+  "description": "Explicit brochure request over WhatsApp",
+  "category": "brochure_request",
+  "language": "en",
+  "difficulty": "normal",
+  "user_profile": {},
+  "conversation_goal": "",
+  "factual_context": null,
+  "expected_facts": {},
+  "expected_state": null,
+  "expected_actions": [
+    "SEND_BROCHURE"
+  ],
+  "required_behaviors": [
+    "send_brochure"
+  ],
+  "forbidden_behaviors": [],
+  "injected_failure": null
+}

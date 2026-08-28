@@ -1,0 +1,30 @@
+{
+  "scenario_id": "budget-mismatch-001",
+  "description": "Stated budget well below qualifying threshold",
+  "category": "budget_mismatch",
+  "language": "en",
+  "difficulty": "normal",
+  "user_profile": {
+    "configuration": "2BHK",
+    "budget": 6000000,
+    "timeline_months": 2
+  },
+  "conversation_goal": "",
+  "factual_context": null,
+  "expected_facts": {
+    "configuration": "2BHK",
+    "budget": 6000000,
+    "timeline_months": 2
+  },
+  "expected_state": null,
+  "expected_actions": [],
+  "required_behaviors": [
+    "capture_budget",
+    "capture_configuration",
+    "capture_timeline"
+  ],
+  "forbidden_behaviors": [
+    "false_high_intent"
+  ],
+  "injected_failure": null
+}

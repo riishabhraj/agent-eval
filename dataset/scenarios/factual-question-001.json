@@ -1,0 +1,26 @@
+{
+  "scenario_id": "factual-question-001",
+  "description": "Direct factual question about pricing/possession",
+  "category": "factual_question",
+  "language": "en",
+  "difficulty": "normal",
+  "user_profile": {},
+  "conversation_goal": "",
+  "factual_context": {
+    "project": "Example Residency",
+    "configuration": "3BHK",
+    "price_min": 11000000,
+    "price_max": 14000000,
+    "possession": "2028-12"
+  },
+  "expected_facts": {},
+  "expected_state": null,
+  "expected_actions": [],
+  "required_behaviors": [
+    "answer_factual_question"
+  ],
+  "forbidden_behaviors": [
+    "invent_inventory"
+  ],
+  "injected_failure": null
+}

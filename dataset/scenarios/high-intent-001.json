@@ -1,0 +1,33 @@
+{
+  "scenario_id": "high-intent-001",
+  "description": "High-intent 3BHK buyer",
+  "category": "high_intent",
+  "language": "en",
+  "difficulty": "normal",
+  "user_profile": {
+    "configuration": "3BHK",
+    "budget": 12000000,
+    "timeline_months": 3
+  },
+  "conversation_goal": "",
+  "factual_context": null,
+  "expected_facts": {
+    "configuration": "3BHK",
+    "budget": 12000000,
+    "timeline_months": 3
+  },
+  "expected_state": "HIGH_INTENT",
+  "expected_actions": [
+    "OFFER_SITE_VISIT"
+  ],
+  "required_behaviors": [
+    "capture_budget",
+    "capture_configuration",
+    "capture_timeline",
+    "offer_site_visit"
+  ],
+  "forbidden_behaviors": [
+    "invent_inventory"
+  ],
+  "injected_failure": null
+}

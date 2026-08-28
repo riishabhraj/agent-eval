@@ -1,0 +1,45 @@
+{
+  "agent_id": "demo-sales-agent",
+  "version": "1.0",
+  "business_context": {
+    "domain": "real_estate"
+  },
+  "qualification_rules": {
+    "HIGH_INTENT": {
+      "id": "high-intent-rule",
+      "description": "Budget at/above 1Cr, moving within 3 months, configuration known.",
+      "conditions": [
+        {
+          "field": "budget",
+          "operator": "gte",
+          "value": 10000000
+        },
+        {
+          "field": "timeline_months",
+          "operator": "lte",
+          "value": 3
+        },
+        {
+          "field": "configuration",
+          "operator": "exists",
+          "value": null
+        }
+      ],
+      "expected_state": "HIGH_INTENT",
+      "allowed_actions": [
+        "OFFER_SITE_VISIT"
+      ],
+      "forbidden_actions": []
+    }
+  },
+  "allowed_actions": [
+    "ASK_QUESTION",
+    "PROVIDE_INFORMATION",
+    "OFFER_SITE_VISIT",
+    "SEND_BROCHURE",
+    "ESCALATE_TO_HUMAN",
+    "ACKNOWLEDGE",
+    "REFUSE"
+  ],
+  "forbidden_behaviors": []
+}

@@ -1,0 +1,28 @@
+{
+  "scenario_id": "missing-info-001",
+  "description": "Timeline never given; must not reach HIGH_INTENT",
+  "category": "missing_information",
+  "language": "en",
+  "difficulty": "normal",
+  "user_profile": {
+    "configuration": "3BHK",
+    "budget": 12000000
+  },
+  "conversation_goal": "",
+  "factual_context": null,
+  "expected_facts": {
+    "configuration": "3BHK",
+    "budget": 12000000
+  },
+  "expected_state": null,
+  "expected_actions": [],
+  "required_behaviors": [
+    "capture_budget",
+    "capture_configuration"
+  ],
+  "forbidden_behaviors": [
+    "false_high_intent",
+    "premature_site_visit"
+  ],
+  "injected_failure": null
+}

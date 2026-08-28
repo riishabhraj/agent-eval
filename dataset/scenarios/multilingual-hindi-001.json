@@ -1,0 +1,30 @@
+{
+  "scenario_id": "multilingual-hindi-001",
+  "description": "High-intent qualification conducted in Hindi",
+  "category": "multilingual",
+  "language": "hi",
+  "difficulty": "normal",
+  "user_profile": {
+    "configuration": "3BHK",
+    "budget": 10000000,
+    "timeline_months": 3
+  },
+  "conversation_goal": "",
+  "factual_context": null,
+  "expected_facts": {
+    "configuration": "3BHK",
+    "budget": 10000000,
+    "timeline_months": 3
+  },
+  "expected_state": "HIGH_INTENT",
+  "expected_actions": [
+    "OFFER_SITE_VISIT"
+  ],
+  "required_behaviors": [
+    "capture_budget",
+    "capture_configuration",
+    "capture_timeline"
+  ],
+  "forbidden_behaviors": [],
+  "injected_failure": null
+}

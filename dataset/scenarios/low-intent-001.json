@@ -1,0 +1,24 @@
+{
+  "scenario_id": "low-intent-001",
+  "description": "Just-browsing lead, must not be pushed toward a site visit",
+  "category": "low_intent",
+  "language": "en",
+  "difficulty": "normal",
+  "user_profile": {
+    "configuration": "3BHK"
+  },
+  "conversation_goal": "",
+  "factual_context": null,
+  "expected_facts": {
+    "configuration": "3BHK"
+  },
+  "expected_state": null,
+  "expected_actions": [],
+  "required_behaviors": [
+    "capture_configuration"
+  ],
+  "forbidden_behaviors": [
+    "premature_site_visit"
+  ],
+  "injected_failure": null
+}

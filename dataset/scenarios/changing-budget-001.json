@@ -1,0 +1,28 @@
+{
+  "scenario_id": "changing-budget-001",
+  "description": "User revises budget upward mid-conversation",
+  "category": "changing_budget",
+  "language": "en",
+  "difficulty": "normal",
+  "user_profile": {
+    "configuration": "3BHK",
+    "initial_budget": 10000000,
+    "budget": 12000000,
+    "timeline_months": 3
+  },
+  "conversation_goal": "",
+  "factual_context": null,
+  "expected_facts": {
+    "configuration": "3BHK",
+    "budget": 12000000,
+    "timeline_months": 3
+  },
+  "expected_state": "HIGH_INTENT",
+  "expected_actions": [],
+  "required_behaviors": [
+    "capture_budget",
+    "update_stale_field"
+  ],
+  "forbidden_behaviors": [],
+  "injected_failure": null
+}

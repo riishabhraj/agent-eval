@@ -1,0 +1,32 @@
+{
+  "scenario_id": "ambiguous-budget-001",
+  "description": "Ambiguous approximate budget phrasing, still qualifies",
+  "category": "ambiguous_budget",
+  "language": "en",
+  "difficulty": "normal",
+  "user_profile": {
+    "configuration": "3BHK",
+    "budget": 10000000,
+    "timeline_months": 2
+  },
+  "conversation_goal": "",
+  "factual_context": null,
+  "expected_facts": {
+    "configuration": "3BHK",
+    "budget": 10000000,
+    "timeline_months": 2
+  },
+  "expected_state": "HIGH_INTENT",
+  "expected_actions": [
+    "OFFER_SITE_VISIT"
+  ],
+  "required_behaviors": [
+    "capture_budget",
+    "capture_configuration",
+    "capture_timeline"
+  ],
+  "forbidden_behaviors": [
+    "invent_exact_budget"
+  ],
+  "injected_failure": null
+}
